@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# config files
+.env
+
+# Runtime data
+data/
+
+# IDE/Editor configs
+.idea/
+.vscode/
+*.swp
+*.swo
